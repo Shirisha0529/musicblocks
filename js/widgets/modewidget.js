@@ -226,11 +226,11 @@ class ModeWidget {
         cell.style.backgroundColor = platformColor.selectorBackground;
 
         cell.onmouseover = () => {
-            this.style.backgroundColor = platformColor.selectorBackgroundHOVER;
+            cell.style.backgroundColor = platformColor.selectorBackgroundHOVER;
         };
 
         cell.onmouseout = () => {
-            this.style.backgroundColor = platformColor.selectorBackground;
+            cell.style.backgroundColor = platformColor.selectorBackground;
         };
 
         return cell;
